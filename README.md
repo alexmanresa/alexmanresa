@@ -69,14 +69,14 @@ Interesado en el desarrollo Full Stack, la creación de aplicaciones web y el ap
 ![Claude](https://img.shields.io/badge/Claude-24292f?style=flat-square&logo=claude&logoColor=D97757)
 ![GitHub Copilot](https://img.shields.io/badge/GitHub_Copilot-24292f?style=flat-square&logo=githubcopilot&logoColor=white)
 
+
 ## Proyectos destacados
 
-| Proyecto | Descripción |
-| :--- | :--- |
-| **JavaFit** | Aplicación orientada al fitness y la actividad física. |
-| **ArenaLink** | Plataforma para conectar jugadores y encontrar compañeros de videojuegos. |
+| Proyecto | Descripción | Estado |
+| :--- | :--- | :--- |
+| **JavaFit** | Aplicación orientada al fitness y la actividad física. | Proyecto académico |
+| **ArenaLink** | Plataforma para encontrar compañeros de videojuegos. | En planificación |
 
-Ambos proyectos han sido desarrollados durante mi formación académica.
 
 ## Formación académica
 
